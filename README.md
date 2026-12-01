@@ -1,3 +1,6 @@
+just start the (Sae Organizer.exe) file
+---------------------------------------
+
 🎬 This is a free little tool to organize your photos and videos 🖼️
 Pick an operation, then click START.
 
@@ -6,7 +9,6 @@ Pick an operation, then click START.
 ☕ If you'd like to buy me a coffee, find me here ☕
    saeedkhalili.com
 
- from Saeed Khalili
 
 🎬 این یک برنامک رایگان برای مرتب کردن عکس‌ها و فیلم‌های شماست 🖼️
 یک عملیات انتخاب کنید، سپس روی شروع بزنید.
