@@ -15,3 +15,6 @@ saeedkhalili.com
 💎 کاملاً رایگان — بدون بدافزار، بدون تبلیغات، بدون هزینه‌ی پنهان 💎
 
 ☕ اگر دوست داشتید برام قهوه بخرید، از طریق سایت پیدام کنید ☕
+
+also you can download directly from my portfolio website with this link:
+http://saeedkhalili.com/wp-content/uploads/2026/11/Sae-Organizer.zip
