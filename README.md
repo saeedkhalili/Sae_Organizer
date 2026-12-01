@@ -1,4 +1,4 @@
-just start the (Sae Organizer.exe) file
+just download the part1 & 2 then extract it and start the (Sae Organizer.exe) file
 ---------------------------------------
 
 🎬 This is a free little tool to organize your photos and videos 🖼️
